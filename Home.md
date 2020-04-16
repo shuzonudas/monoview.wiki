@@ -8,5 +8,5 @@ If you see the animation then congratulation! Your monoView is working!
 # Install Library
 
 # Connect the Programmer
-
-[![Enlarge Image](https://github.com/shuzonudas/monoview/blob/master/Images/Programmer_connection.png)](https://raw.githubusercontent.com/shuzonudas/monoview/master/Images/Programmer_connection.png)
+Connect the programmer as shown below. It is designed to be breadboard friendly.
+[![Enlarge Image](https://github.com/shuzonudas/monoview/blob/master/Images/Programmer_connection.png)]
