@@ -1,4 +1,18 @@
-## Buttons, SD card, Power Switch, SD card holder and the battery connector
+## The Schematics
+You can find the schematics of the device at design folder.
+## Buttons
+![](https://github.com/shuzonudas/monoview/blob/master/Design/monoView-mainboard/ATmega328.png)
+![](https://github.com/shuzonudas/monoview/blob/master/Design/monoView-mainboard/Buttons.png)
+
+Three buttons are user programmable and one is for resetting the device. On the front of the device, you can see D3, D5, D8 and RST silk screen. 
+
+## SD card
+![](https://github.com/shuzonudas/monoview/blob/master/Design/monoView-mainboard/SD-card%20holder.png)
+
+To use the SD card, initialize "SD.begin(10)" in arduino sketrch.
+
+## Power Switch
+## Battery connector
 ## Clock and Watch Board
 ## Full size programmer
 ## Fist Contact
